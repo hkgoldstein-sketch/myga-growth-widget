@@ -1,0 +1,11 @@
+const assert = require("assert");
+const { growth } = require("./myga-widget.js");
+const a = growth(100000, 5, 5, "annual");
+assert(Math.abs(a.value - 127628.15625) < 1e-6, "annual 100k @5% 5y = 127,628.16");
+const m = growth(100000, 5, 5, "monthly");
+assert(Math.abs(m.value - 128335.87) < 0.01, "monthly 100k @5% 5y = 128,335.87");
+assert(Math.abs(a.monthlyPayout - 416.6667) < 1e-3);
+assert(Math.abs(a.effectiveAnnualYield - 0.05) < 1e-12);
+assert.strictEqual(growth(-1, 5, 5), null);
+assert.strictEqual(a.rows.length, 5);
+console.log("ok");

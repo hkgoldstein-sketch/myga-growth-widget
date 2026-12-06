@@ -1,0 +1,1 @@
+{"name":"myga-growth-widget","version":"1.0.0","description":"Embeddable MYGA (multi-year guaranteed annuity) growth calculator. One script tag, no dependencies.","main":"myga-widget.js","scripts":{"test":"node test.js"},"license":"MIT","homepage":"https://hansgoldstein.com/tools/myga-compass/","keywords":["annuity","myga","calculator","compound-interest","widget","finance"]}
